@@ -1,0 +1,82 @@
+name: godarna
+description: منصة تأجير العقارات المغربية
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=2.19.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Supabase للمصادقة وقاعدة البيانات
+  supabase_flutter: ^1.10.25
+  
+  # إدارة الحالة
+  provider: ^6.0.5
+  
+  # التنقل
+  go_router: ^10.1.2
+  
+  # الطلبات HTTP
+  http: ^1.1.0
+  
+  # تخزين محلي
+  shared_preferences: ^2.2.2
+  
+  # معالجة الصور
+  image_picker: ^1.0.4
+  cached_network_image: ^3.3.0
+  
+  # الخرائط والموقع
+  geolocator: ^10.1.0
+  google_maps_flutter: ^2.5.0
+  
+  # تدويل
+  flutter_localizations:
+    sdk: flutter
+  intl: ^0.18.1
+  
+  # UI Components
+  flutter_svg: ^2.0.7
+  shimmer: ^3.0.0
+  
+  # التاريخ والوقت
+  persian_datetime_picker: ^2.7.0
+  
+  # إشعارات
+  firebase_messaging: ^14.7.6
+  firebase_core: ^2.24.2
+  
+  # أيقونات
+  cupertino_icons: ^1.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+  
+  # الخطوط العربية
+  fonts:
+    - family: Cairo
+      fonts:
+        - asset: assets/fonts/Cairo-Regular.ttf
+        - asset: assets/fonts/Cairo-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/Cairo-SemiBold.ttf
+          weight: 600
+          
+  # الأصول
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/lang/
+
+flutter_intl:
+  enabled: true
